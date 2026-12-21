@@ -394,10 +394,17 @@ function loopin_handle_enquiry() {
 		array( 'Reply-To: ' . $data['email'] )
 	);
 
+	// 3. Show the Thank You page (falls back to the form page if it is missing).
+	$thanks = get_page_by_path( 'thank-you' ) ? home_url( '/thank-you/' ) : add_query_arg( 'enquiry', 'sent', $back ) . '#contact-form';
 	if ( $wants_json ) {
-		wp_send_json_success( array( 'message' => __( 'Thank you. Your message has been sent. We reply within one business day.', 'loopin' ) ) );
+		wp_send_json_success(
+			array(
+				'message'  => __( 'Thank you. Your message has been sent. We reply within one business day.', 'loopin' ),
+				'redirect' => $thanks,
+			)
+		);
 	}
-	wp_safe_redirect( add_query_arg( 'enquiry', 'sent', $back ) . '#contact-form' );
+	wp_safe_redirect( $thanks );
 	exit;
 }
 add_action( 'admin_post_nopriv_loopin_enquiry', 'loopin_handle_enquiry' );

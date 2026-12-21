@@ -177,6 +177,10 @@
 			} )
 			.then( function ( json ) {
 				if ( json && json.success ) {
+					if ( json.data && json.data.redirect ) {
+						window.location.href = json.data.redirect;
+						return;
+					}
 					form.reset();
 					if ( counter ) {
 						counter.textContent = '0';
