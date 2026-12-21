@@ -3532,7 +3532,7 @@ svg.loopin-logo__mark {
 .loopin-thanks__inner {
 	position: relative;
 	z-index: 1;
-	max-width: 760px;
+	max-width: 1040px;
 	margin-inline: auto !important;
 	text-align: center;
 }
@@ -3568,7 +3568,7 @@ svg.loopin-logo__mark {
 }
 
 .loopin-thanks .loopin-thanks__text {
-	max-width: 560px;
+	max-width: 600px;
 	margin-inline: auto;
 	color: var(--wp--preset--color--muted);
 }
@@ -3634,19 +3634,6 @@ svg.loopin-logo__mark {
 
 .loopin-thanks .loopin-thanks__social svg {
 	fill: currentColor;
-}
-
-.loopin-thanks .loopin-thanks__home {
-	margin-top: 28px;
-	font-size: var(--wp--preset--font-size--small);
-}
-
-.loopin-thanks .loopin-thanks__home a {
-	color: var(--wp--preset--color--muted);
-}
-
-.loopin-thanks .loopin-thanks__home a:hover {
-	color: var(--wp--preset--color--gold);
 }
 
 @media (max-width: 781px) {

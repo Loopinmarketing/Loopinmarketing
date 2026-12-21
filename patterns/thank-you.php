@@ -53,11 +53,19 @@
 <div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/services/">View Services →</a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
-<!-- /wp:column --></div>
-<!-- /wp:columns -->
+<!-- /wp:column -->
 
-<!-- wp:paragraph {"className":"loopin-thanks__home"} -->
-<p class="loopin-thanks__home"><a href="/">Back to Home</a></p>
-<!-- /wp:paragraph --></div>
+<!-- wp:column {"className":"loopin-thanks__card"} -->
+<div class="wp-block-column loopin-thanks__card"><!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Explore More</h2>
+<!-- /wp:heading -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/">Back to Home →</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
