@@ -1348,7 +1348,6 @@ function loopin_service_details() {
 					array( 'Coupon & discount management', false, false, false, false, true ),
 					array( 'Customer support', '3 months', '3 months', '6 months', '6 months', '6 months' ),
 					array( 'Delivery timeline', '3–5 days', '5–7 days', '10–15 days', '15–25 days', '20–30 days' ),
-					array( 'Package price', '₹4,999', '₹24,999', '₹39,999', '₹39,999+', 'Custom' ),
 				),
 			),
 			'terms'     => array(
