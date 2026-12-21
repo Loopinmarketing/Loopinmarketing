@@ -3529,9 +3529,10 @@ svg.loopin-logo__mark {
 	opacity: 0.08;
 }
 
-.loopin-thanks__inner {
+.loopin-thanks .loopin-thanks__inner {
 	position: relative;
 	z-index: 1;
+	width: 100%;
 	max-width: 1040px;
 	margin-inline: auto !important;
 	text-align: center;
