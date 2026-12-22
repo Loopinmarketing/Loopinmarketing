@@ -17,7 +17,7 @@ if ( ! defined( 'ABSPATH' ) ) {
  */
 function loopin_contact_details() {
 	return array(
-		'email'            => 'loopinmarketing23@gmail.com',
+		'email'            => 'hello@loopinmarketing.com',
 		'phone'            => '+91 93617 35234',
 		'phone_link'       => '+919361735234',
 		'address'          => '5/6, Bharathi Salai, Andavar Nagar, Ramapuram, Chennai 600089',
