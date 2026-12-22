@@ -42,7 +42,8 @@ The official website of **Loopin Marketing**, a digital marketing agency in Chen
 - 📰 Blog with featured post, category filter buttons, 3-column grid and page numbers
 - ⏱️ Automatic read time, related posts and reading progress bar on blog posts
 - 📑 Table of contents on long blog posts
-- ✉️ Built-in contact form that saves every enquiry in WordPress and emails it
+- ✉️ Built-in contact form that saves every enquiry in WordPress and emails it to hello@loopinmarketing.com
+- 🎉 Thank You page after an enquiry is sent, with social links and quick links to the services and home page
 - 📋 The form's budget list shows the prices of the service the visitor picks
 - 🛡️ Spam protection without puzzles: hidden trap field, time check and rate limit
 - 📥 Private "Enquiries" section in wp-admin with an unread count
@@ -160,7 +161,8 @@ loopin/
 2. 🎨 The Loopin theme lays it out in the dark and gold design
 3. ⚡ LiteSpeed Cache clears itself and the change is live in seconds
 4. ✉️ Visitors pick a plan or send enquiries through the contact form or WhatsApp
-5. 📥 Enquiries arrive by email and are saved in WordPress
+5. 🎉 They land on a Thank You page with links to keep exploring
+6. 📥 Enquiries arrive by email at hello@loopinmarketing.com and are saved in WordPress
 
 ---
 
