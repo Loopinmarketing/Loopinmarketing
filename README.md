@@ -36,7 +36,7 @@ The official website of **Loopin Marketing**, a digital marketing agency in Chen
 
 - 🎨 Dark and gold design with global styles editable in the Site Editor
 - 🧱 Every section is a block pattern that can be added, moved or removed
-- 🎬 "Fresh From Loopin" reels on the Home page: Instagram reel covers that play in a popup, swipeable on phones
+- 🎬 "Fresh From Loopin" reels on the Home page: Instagram reel covers that open the reel on Instagram, swipeable on phones
 - 🧩 10 service pages: ChatGPT Ads, Video Production, Website Development, Social Media Marketing, Influencer Marketing, Meta Ads, SEO, Google Ads, LinkedIn Marketing, Spotify Ads
 - 💰 Price plans on each service page, with one-time and custom pricing cards, a package comparison table and terms
 - 🎯 Choosing a plan opens the contact form with the service and plan already filled in and locked
@@ -132,7 +132,6 @@ loopin/
 │       ├── motion.js
 │       ├── navigation.js
 │       ├── offer.js
-│       ├── reels.js
 │       └── rotator.js
 ├── inc/
 │   ├── blog.php

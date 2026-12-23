@@ -3772,65 +3772,6 @@ svg.loopin-logo__mark {
 	}
 }
 
-/* Reel popup */
-.loopin-reel-modal {
-	width: min(420px, calc(100vw - 32px));
-	max-height: calc(100vh - 32px);
-	padding: 52px 0 0;
-	border: 1px solid var(--wp--preset--color--border-strong);
-	border-radius: 14px;
-	color: var(--wp--preset--color--white);
-	background: var(--wp--preset--color--surface);
-	overflow: hidden;
-}
-
-.loopin-reel-modal::backdrop {
-	background: rgba(0, 0, 0, 0.8);
-}
-
-.loopin-reel-modal__frame video {
-	display: block;
-	width: 100%;
-	height: min(700px, calc(100vh - 150px));
-	background: #000;
-	object-fit: contain;
-}
-
-.loopin-reel-modal__frame iframe {
-	display: block;
-	width: 100%;
-	height: min(700px, calc(100vh - 150px));
-	border: 0;
-	background: #fff;
-}
-
-.loopin-reel-modal__close {
-	position: absolute;
-	top: 8px;
-	right: 8px;
-	z-index: 1;
-	width: 36px;
-	height: 36px;
-	border: 0;
-	border-radius: 50%;
-	color: var(--wp--preset--color--black);
-	background: var(--wp--preset--color--gold);
-	font-size: 24px;
-	line-height: 1;
-	cursor: pointer;
-}
-
-.loopin-reel-modal__link {
-	display: block;
-	padding: 12px;
-	text-align: center;
-	font-size: var(--wp--preset--font-size--small);
-	color: var(--wp--preset--color--gold);
-}
-
-html.loopin-reel-open {
-	overflow: hidden;
-}
 
 @media (prefers-reduced-motion: reduce) {
 	.loopin-reel,
