@@ -3788,6 +3788,14 @@ svg.loopin-logo__mark {
 	background: rgba(0, 0, 0, 0.8);
 }
 
+.loopin-reel-modal__frame video {
+	display: block;
+	width: 100%;
+	height: min(700px, calc(100vh - 150px));
+	background: #000;
+	object-fit: contain;
+}
+
 .loopin-reel-modal__frame iframe {
 	display: block;
 	width: 100%;

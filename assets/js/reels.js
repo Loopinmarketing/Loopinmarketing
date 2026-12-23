@@ -15,7 +15,7 @@
 	dialog.innerHTML =
 		'<button type="button" class="loopin-reel-modal__close" aria-label="Close">&times;</button>' +
 		'<div class="loopin-reel-modal__frame"></div>' +
-		'<a class="loopin-reel-modal__link" target="_blank" rel="noopener">Open on Instagram →</a>';
+		'<a class="loopin-reel-modal__link" target="_blank" rel="noopener">Open reel on Instagram →</a>';
 	document.body.appendChild( dialog );
 
 	var frame = dialog.querySelector( '.loopin-reel-modal__frame' );
@@ -44,13 +44,28 @@
 				return;
 			}
 			event.preventDefault();
-			var iframe = document.createElement( 'iframe' );
-			iframe.src = 'https://www.instagram.com/reel/' + code + '/embed/';
-			iframe.title = card.querySelector( 'img' ).alt;
-			iframe.allow = 'autoplay; encrypted-media; picture-in-picture';
-			iframe.setAttribute( 'allowfullscreen', '' );
+			var img = card.querySelector( 'img' );
+			var video = card.getAttribute( 'data-video' );
+			var player;
+			if ( video ) {
+				// The reel's own video file: plays right here on the website.
+				player = document.createElement( 'video' );
+				player.src = video;
+				player.poster = img.currentSrc || img.src;
+				player.controls = true;
+				player.autoplay = true;
+				player.playsInline = true;
+				player.setAttribute( 'playsinline', '' );
+			} else {
+				// No video file yet: Instagram's own player.
+				player = document.createElement( 'iframe' );
+				player.src = 'https://www.instagram.com/reel/' + code + '/embed/';
+				player.allow = 'autoplay; encrypted-media; picture-in-picture';
+				player.setAttribute( 'allowfullscreen', '' );
+			}
+			player.title = img.alt;
 			frame.innerHTML = '';
-			frame.appendChild( iframe );
+			frame.appendChild( player );
 			link.href = card.href;
 			document.documentElement.classList.add( 'loopin-reel-open' );
 			dialog.showModal();
