@@ -9,7 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'LOOPIN_VERSION', '0.38.3' );
+define( 'LOOPIN_VERSION', '0.39.0' );
 
 require_once get_theme_file_path( 'inc/services.php' );
 require_once get_theme_file_path( 'inc/blog.php' );
@@ -86,6 +86,16 @@ function loopin_enqueue_assets() {
 		wp_enqueue_script(
 			'loopin-rotator',
 			get_theme_file_uri( 'assets/js/rotator.js' ),
+			array(),
+			LOOPIN_VERSION,
+			array(
+				'strategy'  => 'defer',
+				'in_footer' => true,
+			)
+		);
+		wp_enqueue_script(
+			'loopin-reels',
+			get_theme_file_uri( 'assets/js/reels.js' ),
 			array(),
 			LOOPIN_VERSION,
 			array(
