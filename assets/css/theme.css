@@ -3776,7 +3776,7 @@ svg.loopin-logo__mark {
 .loopin-reel-modal {
 	width: min(420px, calc(100vw - 32px));
 	max-height: calc(100vh - 32px);
-	padding: 0;
+	padding: 52px 0 0;
 	border: 1px solid var(--wp--preset--color--border-strong);
 	border-radius: 14px;
 	color: var(--wp--preset--color--white);
@@ -3791,7 +3791,7 @@ svg.loopin-logo__mark {
 .loopin-reel-modal__frame iframe {
 	display: block;
 	width: 100%;
-	height: min(720px, calc(100vh - 110px));
+	height: min(700px, calc(100vh - 150px));
 	border: 0;
 	background: #fff;
 }
