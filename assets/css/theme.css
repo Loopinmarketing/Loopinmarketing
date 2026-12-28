@@ -3821,15 +3821,23 @@ svg.loopin-logo__mark {
 }
 
 .loopin-works__videos {
-	display: grid;
-	grid-auto-flow: column;
-	grid-auto-columns: minmax(0, 328px);
+	display: flex;
+	flex-wrap: wrap;
 	justify-content: center;
-	gap: 24px;
+	gap: 32px 24px;
 }
 
+/* Up to 3 videos in a line on laptops, 2 on tablets */
 .loopin-works .loopin-work {
+	flex: 0 1 328px;
+	min-width: 0;
 	margin: 0;
+}
+
+@media (min-width: 600px) and (max-width: 1080px) {
+	.loopin-works .loopin-work {
+		flex-basis: min(328px, calc(50% - 12px));
+	}
 }
 
 .loopin-work__frame {
@@ -3922,10 +3930,8 @@ svg.loopin-logo__mark {
 	}
 
 	.loopin-works__videos {
-		grid-template-columns: none;
-		grid-auto-flow: column;
-		grid-auto-columns: 78%;
-		justify-content: start;
+		flex-wrap: nowrap;
+		justify-content: flex-start;
 		gap: 14px;
 		overflow-x: auto;
 		scroll-snap-type: x mandatory;
@@ -3937,6 +3943,7 @@ svg.loopin-logo__mark {
 	}
 
 	.loopin-works .loopin-work {
+		flex: 0 0 78%;
 		scroll-snap-align: start;
 	}
 }

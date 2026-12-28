@@ -9,13 +9,14 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'LOOPIN_VERSION', '0.43.0' );
+define( 'LOOPIN_VERSION', '0.44.0' );
 
 require_once get_theme_file_path( 'inc/services.php' );
 require_once get_theme_file_path( 'inc/blog.php' );
 require_once get_theme_file_path( 'inc/contact-details.php' );
 require_once get_theme_file_path( 'inc/enquiries.php' );
 require_once get_theme_file_path( 'inc/contact.php' );
+require_once get_theme_file_path( 'inc/videos.php' );
 require_once get_theme_file_path( 'inc/performance.php' );
 require_once get_theme_file_path( 'inc/offer-popup.php' );
 require_once get_theme_file_path( 'inc/whatsapp-button.php' );

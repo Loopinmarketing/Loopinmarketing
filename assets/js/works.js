@@ -38,6 +38,10 @@
 			button.hidden = true;
 			video.controls = true;
 			video.focus( { preventScroll: true } );
+			if ( ! video.poster ) {
+				// Without a cover the card shows the picture at 1 second: start from the beginning.
+				video.currentTime = 0;
+			}
 			var started = video.play();
 			if ( started && started.catch ) {
 				started.catch( function ( error ) {
