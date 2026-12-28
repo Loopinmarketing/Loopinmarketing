@@ -1,10 +1,10 @@
 <?php
 /**
- * Title: Works page
+ * Title: Videos page
  * Slug: loopin/works-page
  * Categories: loopin
  * Inserter: no
- * Description: All Works page sections in order: intro, then one row of videos per category. Videos play on the page.
+ * Description: All sections of the Videos page (/videos/) in order: heading, then one row of videos per category. Videos play on the page.
  *
  * To add a video:
  * 1. Put its cover (540 x 960 WebP) in assets/images/works/, e.g. ai-video-3.webp
@@ -16,10 +16,6 @@
  */
 
 $loopin_works = array(
-	'Product Showcase'  => array(
-		'product-showcase-1' => 'Coat Union: Ethnic Wear',
-		'product-showcase-2' => 'Coat Union: Party Blazers',
-	),
 	'Creative Content'  => array(
 		'creative-content-1' => 'Coat Union: Coat for Everyone',
 		'creative-content-2' => 'Coat Union: Store Launch',
@@ -27,13 +23,17 @@ $loopin_works = array(
 	'Personal Branding' => array(
 		'personal-branding-1' => 'Scripto Tattoo',
 	),
-	'AI Videos'         => array(
-		'ai-video-1' => 'Coat Union: New Stock',
-		'ai-video-2' => 'Pawzo: The Pet Spa',
-	),
 	'Models'            => array(
 		'models-1' => 'Male Model Shoot',
 		'models-2' => 'Female Model Shoot',
+	),
+	'Product Showcase'  => array(
+		'product-showcase-1' => 'Coat Union: Ethnic Wear',
+		'product-showcase-2' => 'Coat Union: Party Blazers',
+	),
+	'AI Videos'         => array(
+		'ai-video-1' => 'Coat Union: New Stock',
+		'ai-video-2' => 'Pawzo: The Pet Spa',
 	),
 );
 
@@ -44,16 +44,12 @@ $loopin_number  = 0;
 <!-- wp:group {"align":"full","className":"loopin-section loopin-page-intro","layout":{"type":"constrained"}} -->
 <div class="wp-block-group alignfull loopin-section loopin-page-intro"><!-- wp:group {"align":"wide","className":"loopin-page-intro__inner","layout":{"type":"default"}} -->
 <div class="wp-block-group alignwide loopin-page-intro__inner"><!-- wp:paragraph {"className":"is-style-label"} -->
-<p class="is-style-label">Our Works</p>
+<p class="is-style-label">Our Videos</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":1} -->
 <h1 class="wp-block-heading">Work We’re <em>Proud Of.</em></h1>
-<!-- /wp:heading -->
-
-<!-- wp:paragraph {"className":"loopin-page-intro__text"} -->
-<p class="loopin-page-intro__text">A look at the content we create for brands. Tap any video to play it right here.</p>
-<!-- /wp:paragraph --></div>
+<!-- /wp:heading --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 
@@ -85,5 +81,3 @@ foreach ( $loopin_works as $loopin_category => $loopin_items ) :
 </div>
 <!-- /wp:html --></div>
 <!-- /wp:group -->
-
-<!-- wp:pattern {"slug":"loopin/cta-band"} /-->

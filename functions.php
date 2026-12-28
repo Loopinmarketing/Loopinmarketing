@@ -9,7 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'LOOPIN_VERSION', '0.42.2' );
+define( 'LOOPIN_VERSION', '0.43.0' );
 
 require_once get_theme_file_path( 'inc/services.php' );
 require_once get_theme_file_path( 'inc/blog.php' );
@@ -94,7 +94,7 @@ function loopin_enqueue_assets() {
 			)
 		);
 	}
-	if ( is_page( 'works' ) ) {
+	if ( is_page( 'videos' ) ) {
 		wp_enqueue_script(
 			'loopin-works',
 			get_theme_file_uri( 'assets/js/works.js' ),

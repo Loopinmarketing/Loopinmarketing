@@ -22,7 +22,7 @@ $loopin_home = home_url( '/' );
 
 <!-- wp:navigation-link {"label":"Services","url":"<?php echo esc_url( home_url( '/services/' ) ); ?>","kind":"custom","isTopLevelLink":true} /-->
 
-<!-- wp:navigation-link {"label":"Works","url":"<?php echo esc_url( home_url( '/works/' ) ); ?>","kind":"custom","isTopLevelLink":true} /-->
+<!-- wp:navigation-link {"label":"Videos","url":"<?php echo esc_url( home_url( '/videos/' ) ); ?>","kind":"custom","isTopLevelLink":true} /-->
 
 <!-- wp:navigation-link {"label":"Blogs","url":"<?php echo esc_url( home_url( '/blogs/' ) ); ?>","kind":"custom","isTopLevelLink":true} /-->
 

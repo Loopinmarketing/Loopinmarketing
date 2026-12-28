@@ -47,7 +47,7 @@ add_filter( 'xmlrpc_enabled', '__return_false' );
 remove_action( 'wp_head', 'wp_generator' );
 
 /**
- * Old service addresses keep working: they forward (301) to the new page.
+ * Old page addresses keep working: they forward (301) to the new page.
  */
 function loopin_old_url_redirects() {
 	if ( ! is_404() ) {
@@ -57,6 +57,7 @@ function loopin_old_url_redirects() {
 	$map  = array(
 		'/services/content-creation'         => '/services/video-production/',
 		'/services/advertisement-commercials' => '/services/influencer-marketing/',
+		'/works'                              => '/videos/',
 	);
 	$path = untrailingslashit( (string) $path );
 	if ( isset( $map[ $path ] ) ) {
