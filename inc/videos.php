@@ -95,7 +95,7 @@ function loopin_video_problem( $post_id ) {
  * @return string
  */
 function loopin_video_title_hint( $text, $post ) {
-	return 'loopin_video' === $post->post_type ? __( 'Video title, e.g. Coat Union: New Stock', 'loopin' ) : $text;
+	return 'loopin_video' === $post->post_type ? __( 'Video name, e.g. Coat Union: New Stock (not shown on the page)', 'loopin' ) : $text;
 }
 add_filter( 'enter_title_here', 'loopin_video_title_hint', 10, 2 );
 
@@ -275,6 +275,7 @@ add_action( 'before_delete_post', 'loopin_video_refresh_page' );
 
 /**
  * All category rows with their videos. Categories without videos are left out.
+ * Titles are not printed under the videos (client's choice); screen readers still get them.
  *
  * @return string
  */
@@ -325,7 +326,6 @@ function loopin_videos_html() {
 					<video class="loopin-work__video" controls playsinline preload="metadata" width="720" height="1280" data-no-lazy="1" src="<?php echo esc_url( $url . '#t=1' ); ?>" aria-label="<?php echo esc_attr( $title ); ?>"></video>
 					<?php endif; ?>
 				</div>
-				<figcaption class="loopin-work__title"><?php echo esc_html( $title ); ?></figcaption>
 			</figure>
 		<?php endforeach; ?>
 		</div>

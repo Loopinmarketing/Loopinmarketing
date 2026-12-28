@@ -3909,14 +3909,6 @@ svg.loopin-logo__mark {
 	border-radius: 14px;
 }
 
-.loopin-work__title {
-	margin-top: 14px;
-	text-align: center;
-	color: var(--wp--preset--color--white);
-	font-size: 16px;
-	font-weight: 600;
-}
-
 
 /* Phones: one big video, swipe sideways for the next */
 @media (max-width: 599px) {
