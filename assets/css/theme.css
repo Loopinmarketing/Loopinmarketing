@@ -3787,9 +3787,6 @@ svg.loopin-logo__mark {
    ========================================================================== */
 
 .loopin-works__row {
-	display: grid;
-	grid-template-columns: minmax(0, 1fr) minmax(0, 680px);
-	gap: 48px;
 	padding-block: 64px;
 	border-top: 1px solid var(--wp--preset--color--border);
 }
@@ -3801,6 +3798,12 @@ svg.loopin-logo__mark {
 
 .loopin-works__row:last-child {
 	padding-bottom: 0;
+}
+
+/* Category name on top, its videos below, both centred */
+.loopin-works__head {
+	margin-bottom: 36px;
+	text-align: center;
 }
 
 .loopin-works__number {
@@ -3819,7 +3822,9 @@ svg.loopin-logo__mark {
 
 .loopin-works__videos {
 	display: grid;
-	grid-template-columns: repeat(2, minmax(0, 1fr));
+	grid-auto-flow: column;
+	grid-auto-columns: minmax(0, 328px);
+	justify-content: center;
 	gap: 24px;
 }
 
@@ -3898,31 +3903,24 @@ svg.loopin-logo__mark {
 
 .loopin-work__title {
 	margin-top: 14px;
+	text-align: center;
 	color: var(--wp--preset--color--white);
 	font-size: 16px;
 	font-weight: 600;
 }
 
-/* Laptops: the category name stays in view while its videos scroll */
-@media (min-width: 901px) {
-	.loopin-works__head {
-		position: sticky;
-		top: 120px;
-		align-self: start;
-	}
-}
-
-/* Tablets and phones: category name above its videos */
-@media (max-width: 900px) {
-	.loopin-works__row {
-		grid-template-columns: minmax(0, 1fr);
-		gap: 28px;
-		padding-block: 48px;
-	}
-}
 
 /* Phones: one big video, swipe sideways for the next */
 @media (max-width: 599px) {
+	.loopin-works__row {
+		padding-block: 48px;
+	}
+
+	.loopin-works__head {
+		margin-bottom: 28px;
+		text-align: left;
+	}
+
 	.loopin-works__videos {
 		grid-template-columns: none;
 		grid-auto-flow: column;
