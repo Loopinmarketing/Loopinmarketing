@@ -1,12 +1,15 @@
 /**
  * Works page videos.
  * - A gold play button sits on each cover; a tap plays the video right on the page.
- * - Only one video plays at a time.
+ * - Only one video plays at a time. Starting another one closes the first completely:
+ *   browsers allow only a few open downloads, so paused videos would block the next ones.
  * - When a video ends, its cover and play button come back.
  * If this script does not run, the browser's own video controls still work.
  */
 ( function () {
 	var videos = Array.prototype.slice.call( document.querySelectorAll( '.loopin-work__video' ) );
+
+	var closeCurrent = null;
 
 	videos.forEach( function ( video ) {
 		var button = document.createElement( 'button' );
@@ -18,12 +21,20 @@
 		video.parentNode.appendChild( button );
 
 		function showCover() {
+			if ( closeCurrent === showCover ) {
+				closeCurrent = null;
+			}
+			video.pause();
 			video.controls = false;
 			button.hidden = false;
 			video.load();
 		}
 
 		button.addEventListener( 'click', function () {
+			if ( closeCurrent ) {
+				closeCurrent();
+			}
+			closeCurrent = showCover;
 			button.hidden = true;
 			video.controls = true;
 			video.focus( { preventScroll: true } );
@@ -36,14 +47,6 @@
 					}
 				} );
 			}
-		} );
-
-		video.addEventListener( 'play', function () {
-			videos.forEach( function ( other ) {
-				if ( other !== video ) {
-					other.pause();
-				}
-			} );
 		} );
 
 		video.addEventListener( 'ended', showCover );
