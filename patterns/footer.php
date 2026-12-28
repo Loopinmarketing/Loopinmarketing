@@ -38,6 +38,10 @@ $loopin_services = loopin_services();
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
+<li><a href="<?php echo esc_url( home_url( '/works/' ) ); ?>">Works</a></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
 <li><a href="<?php echo esc_url( home_url( '/blogs/' ) ); ?>">Blogs</a></li>
 <!-- /wp:list-item -->
 
