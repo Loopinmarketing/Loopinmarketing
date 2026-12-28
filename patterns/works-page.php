@@ -19,7 +19,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":1} -->
-<h1 class="wp-block-heading">Work We’re <em>Proud Of.</em></h1>
+<h1 class="wp-block-heading">Videos We’re <em>Proud Of.</em></h1>
 <!-- /wp:heading --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
