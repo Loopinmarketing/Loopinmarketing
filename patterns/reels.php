@@ -4,20 +4,17 @@
  * Slug: loopin/reels
  * Categories: loopin
  * Inserter: no
- * Description: Four Loopin Instagram reels as tall cards. A tap opens the reel on Instagram in a new tab.
+ * Description: The newest Loopin Instagram reels as tall cards. A tap opens the reel on Instagram in a new tab.
  *
- * To change a reel: put its cover (540 x 960 WebP) in assets/images/reels/ named after the reel code,
- * then change the code and alt text below. The code is the part after /reel/ in the Instagram link.
+ * The reels come from the Reels menu in WordPress (inc/reels.php). Without reels the section is hidden.
  *
  * @package Loopin
  */
 
-$loopin_reels = array(
-	'DhOIFMbBXGe' => 'ChatGPT Ads: Truth Revealed',
-	'Dg5ewSKTnDe' => 'Muniyamma Won What Money Can’t Buy',
-	'DhLYaNRhPrK' => 'TTF Vasan’s Biggest Masterstroke',
-	'DgtZwaABAwC' => 'DMart-la Ellame Cheap-nu Nambureengala?',
-);
+$loopin_reels = loopin_live_reels();
+if ( ! $loopin_reels ) {
+	return;
+}
 ?>
 <!-- wp:group {"align":"full","className":"loopin-section loopin-reels","layout":{"type":"constrained"}} -->
 <div class="wp-block-group alignfull loopin-section loopin-reels"><!-- wp:group {"align":"wide","className":"loopin-reels__head","layout":{"type":"default"}} -->
@@ -36,9 +33,13 @@ $loopin_reels = array(
 
 <!-- wp:html -->
 <div class="alignwide loopin-reels__grid">
-<?php foreach ( $loopin_reels as $loopin_code => $loopin_title ) : ?>
-	<a class="loopin-reel" href="<?php echo esc_url( 'https://www.instagram.com/reel/' . $loopin_code . '/' ); ?>" target="_blank" rel="noopener" aria-label="<?php echo esc_attr( 'Watch on Instagram: ' . $loopin_title ); ?>">
-		<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/reels/' . $loopin_code . '.webp' ) ); ?>" width="540" height="960" loading="lazy" decoding="async" alt="<?php echo esc_attr( $loopin_title ); ?>">
+<?php
+foreach ( $loopin_reels as $loopin_reel ) :
+	$loopin_title = $loopin_reel->post_title ? $loopin_reel->post_title : __( 'Loopin Marketing reel', 'loopin' );
+	$loopin_url   = loopin_reel_url( (string) get_post_meta( $loopin_reel->ID, '_loopin_reel_link', true ) );
+	?>
+	<a class="loopin-reel" href="<?php echo esc_url( $loopin_url ); ?>" target="_blank" rel="noopener" aria-label="<?php echo esc_attr( 'Watch on Instagram: ' . $loopin_title ); ?>">
+		<img src="<?php echo esc_url( get_the_post_thumbnail_url( $loopin_reel, 'large' ) ); ?>" width="540" height="960" loading="lazy" decoding="async" alt="<?php echo esc_attr( $loopin_title ); ?>">
 		<span class="loopin-reel__play" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
 	</a>
 <?php endforeach; ?>

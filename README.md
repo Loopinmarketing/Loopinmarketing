@@ -36,7 +36,7 @@ The official website of **Loopin Marketing**, a digital marketing agency in Chen
 
 - 🎨 Dark and gold design with global styles editable in the Site Editor
 - 🧱 Every section is a block pattern that can be added, moved or removed
-- 🎬 "Fresh From Loopin" reels on the Home page: Instagram reel covers that open the reel on Instagram, swipeable on phones
+- 🎬 "Fresh From Loopin" reels on the Home page: the newest 4 Instagram reels, added in WordPress by pasting the link (the cover picture is added automatically), swipeable on phones
 - 🎥 Videos page: client videos in 5 categories (Creative Content, Personal Branding, Models, Product Showcase, AI Videos) that play on the website itself, one at a time
 - 🧩 10 service pages: ChatGPT Ads, Video Production, Website Development, Social Media Marketing, Influencer Marketing, Meta Ads, SEO, Google Ads, LinkedIn Marketing, Spotify Ads
 - 💰 Price plans on each service page, with one-time and custom pricing cards, a package comparison table and terms
@@ -69,6 +69,7 @@ Everything is done in WordPress, no code needed:
 | Write, edit, schedule or delete a blog | Posts |
 | Edit page text and images | Pages |
 | Add, edit or remove a video on the Videos page | Videos |
+| Add an Instagram reel to the Home page (paste the link) | Reels |
 | Read contact form enquiries | Enquiries |
 | Change the offer popup | Patterns → Offer popup |
 | Change colours and fonts | Appearance → Editor → Styles |
@@ -147,6 +148,7 @@ loopin/
 │   ├── logo.php
 │   ├── offer-popup.php
 │   ├── performance.php
+│   ├── reels.php
 │   ├── service-details.php
 │   ├── service-page.php
 │   ├── services.php
