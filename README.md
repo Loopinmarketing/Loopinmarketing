@@ -1,6 +1,6 @@
 # ♾️ Loopin Marketing Website
 
-The official website of **Loopin Marketing**, a digital marketing agency in Chennai. Built as a custom WordPress block theme, so the whole site can be run from WordPress with no coding: publish blogs, edit pages, and read enquiries, with every change live on the website straight away.
+The official website of **Loopin Marketing**, a digital marketing agency in Chennai. Built as a custom WordPress block theme, so the whole site can be run from WordPress with no coding: publish blogs, add videos, edit pages, and read enquiries, with every change live on the website straight away.
 
 ## 🚀 Live Website
 
@@ -37,6 +37,7 @@ The official website of **Loopin Marketing**, a digital marketing agency in Chen
 - 🎨 Dark and gold design with global styles editable in the Site Editor
 - 🧱 Every section is a block pattern that can be added, moved or removed
 - 🎬 "Fresh From Loopin" reels on the Home page: Instagram reel covers that open the reel on Instagram, swipeable on phones
+- 🎥 Videos page: client videos in 5 categories (Creative Content, Personal Branding, Models, Product Showcase, AI Videos) that play on the website itself, one at a time
 - 🧩 10 service pages: ChatGPT Ads, Video Production, Website Development, Social Media Marketing, Influencer Marketing, Meta Ads, SEO, Google Ads, LinkedIn Marketing, Spotify Ads
 - 💰 Price plans on each service page, with one-time and custom pricing cards, a package comparison table and terms
 - 🎯 Choosing a plan opens the contact form with the service and plan already filled in and locked
@@ -67,6 +68,7 @@ Everything is done in WordPress, no code needed:
 |---|---|
 | Write, edit, schedule or delete a blog | Posts |
 | Edit page text and images | Pages |
+| Add, edit or remove a video on the Videos page | Videos |
 | Read contact form enquiries | Enquiries |
 | Change the offer popup | Patterns → Offer popup |
 | Change colours and fonts | Appearance → Editor → Styles |
@@ -132,18 +134,23 @@ loopin/
 │       ├── motion.js
 │       ├── navigation.js
 │       ├── offer.js
-│       └── rotator.js
+│       ├── rotator.js
+│       ├── video-admin.js
+│       └── works.js
 ├── inc/
 │   ├── blog.php
 │   ├── contact.php
 │   ├── contact-details.php
 │   ├── enquiries.php
+│   ├── home-faq.php
 │   ├── legal-content.php
+│   ├── logo.php
 │   ├── offer-popup.php
 │   ├── performance.php
 │   ├── service-details.php
 │   ├── service-page.php
 │   ├── services.php
+│   ├── videos.php
 │   └── whatsapp-button.php
 ├── parts/
 ├── patterns/
